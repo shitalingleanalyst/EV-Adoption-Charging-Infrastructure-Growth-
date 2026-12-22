@@ -101,7 +101,7 @@ Dashboard 2: Charging Infrastructure in India<br>
   charger counts.<br>
 
   Charging Infrastructure in India<br>
-![Charging Infrastructure in India<br>](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
+![Charging Infrastructure in India<br>](https://github.com/shitalingleanalyst/EV-Adoption-Charging-Infrastructure-Growth-/blob/main/Charging%20Infrastructure.png)<br>
   
 Dashboard 3: Future Demand<br>
 
