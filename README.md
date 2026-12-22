@@ -84,8 +84,7 @@ Dashboard 1: Electric Vehicle Adoption in India<br>
 - Fuel Type Distribution: A donut chart compares ELECTRIC(BOV) and
   PURE EV registrations.<br>
 
- IPL Dashboard - Team Overview<br>
-![IPL Dashboard Overview](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
+![Electric Vehicle Adoption in India]((https://github.com/shitalingleanalyst/EV-Adoption-Charging-Infrastructure-Growth-/blob/main/EV%20adoption.png))<br>
   
 Dashboard 2: Charging Infrastructure in India<br>
 
