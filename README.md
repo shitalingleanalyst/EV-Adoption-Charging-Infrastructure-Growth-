@@ -84,7 +84,9 @@ Dashboard 1: Electric Vehicle Adoption in India<br>
 - Fuel Type Distribution: A donut chart compares ELECTRIC(BOV) and
   PURE EV registrations.<br>
 
-![Electric Vehicle Adoption in India]((https://github.com/shitalingleanalyst/EV-Adoption-Charging-Infrastructure-Growth-/blob/main/EV%20adoption.png))<br>
+ Electric Vehicle Adoption in India<br>
+
+![Electric Vehicle Adoption in India](https://github.com/shitalingleanalyst/EV-Adoption-Charging-Infrastructure-Growth-/blob/main/EV%20adoption.png)<br>
   
 Dashboard 2: Charging Infrastructure in India<br>
 
@@ -98,10 +100,10 @@ Dashboard 2: Charging Infrastructure in India<br>
 - State-wise Details: A table provides detailed station and
   charger counts.<br>
 
-  IPL Dashboard - Team Overview<br>
-![IPL Dashboard Overview](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
+  Charging Infrastructure in India<br>
+![Charging Infrastructure in India<br>](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
   
-Dashboard 3: Future Demand
+Dashboard 3: Future Demand<br>
 
 - EV Registration Forecast: Displays projected registration growth
   with a forecast confidence band.<br>
@@ -110,8 +112,8 @@ Dashboard 3: Future Demand
 - Existing vs Required Stations: Compares the December 2025
   baseline with projected requirements.<br>
 
-  IPL Dashboard - Team Overview<br>
-![IPL Dashboard Overview](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
+   Future Demand<br>
+![Future Demand](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
   
 Forecasting Methodology<br>
 The scenario uses approximately 22% annual EV registration growth, based
