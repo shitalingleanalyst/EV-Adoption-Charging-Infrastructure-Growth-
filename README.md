@@ -113,7 +113,7 @@ Dashboard 3: Future Demand<br>
   baseline with projected requirements.<br>
 
    Future Demand<br>
-![Future Demand](https://github.com/shitalingleanalyst/IPL_Dashboard/blob/main/Screenshot%202026-05-15%20202806.png)<br>
+![Future Demand](https://github.com/shitalingleanalyst/EV-Adoption-Charging-Infrastructure-Growth-/blob/main/Future%20Demands.png)<br>
   
 Forecasting Methodology<br>
 The scenario uses approximately 22% annual EV registration growth, based
@@ -121,11 +121,11 @@ on the 2023--2025 compound growth rate. It assumes a constant ratio of
 approximately 272 cumulative registrations per public charging station,
 based on 7,936,410 registrations through 2025 and 29,151 stations.<br>
 
-  Year     Estimated total stations   Additional stations vs. 2025
-  2027                       52,598                         23,447
-2028                       68,318                         39,167
-2029                       87,496                         58,345
-2030                      110,893                         81,742
+|  Year   |  Estimated total stations  |  Additional stations vs. 2025  |<br>
+| 2027    |                  52,598    |                    23,447      |<br>
+| 2028    |                  68,318    |                    39,167      |<br>
+| 2029    |                 87,496     |                   58,345       |<br>
+| 2030    |                 110,893    |                    81,742      |<br>
 
 These are approximate scenario estimates, not official government
 targets or guaranteed forecasts. Cumulative registrations are used as a
